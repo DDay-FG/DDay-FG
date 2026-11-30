@@ -1,8 +1,8 @@
 # Darrell Day
 
-Applied AI and financial software. Founder at [Far Gradient](https://fargradient.com/). Working in Rust, Python, and TypeScript.
+Founder at [TenFour Labs](https://tenfourlabs.ai/). Commercial credit RL environments, local-first AI agent systems, and financial software in Rust, Python, and TypeScript.
 
-[darrell.day](https://darrell.day/) | [fargradient.com](https://fargradient.com/) | [LinkedIn](https://linkedin.com/in/darrellday/)
+[darrell.day](https://darrell.day/) | [tenfourlabs.ai](https://tenfourlabs.ai/) | [LinkedIn](https://linkedin.com/in/darrellday/)
 
 ## Selected repositories
 
