@@ -1,6 +1,6 @@
 # Darrell Day
 
-Founder at [TenFour Labs](https://tenfourlabs.ai/). Commercial credit RL environments, local-first AI agent systems, and financial software in Rust, Python, and TypeScript.
+Founder at [TenFour Labs](https://tenfourlabs.ai/). Commercial credit RL environments, local-first AI agent systems, and financial software in Rust, Python, TypeScript, and Swift.
 
 [darrell.day](https://darrell.day/) | [tenfourlabs.ai](https://tenfourlabs.ai/) | [LinkedIn](https://linkedin.com/in/darrellday/)
 
@@ -9,6 +9,7 @@ Founder at [TenFour Labs](https://tenfourlabs.ai/). Commercial credit RL environ
 | Repository | Stack | Focus |
 |---|---|---|
 | [`wut`](https://github.com/DDay-FG/wut) | Rust, AppKit | Native macOS Question Island, CLI, and MCP server routing interactive prompts across coding agents |
+| [`trace-companion`](https://github.com/DDay-FG/trace-companion) | Swift 6, TypeScript, Bun | Localhost frosted-glass macOS companion and unified chronological timeline for live AI reasoning traces across five harnesses |
 | [`apie-portfolio-engine`](https://github.com/DDay-FG/apie-portfolio-engine) | Rust, Python, TypeScript | Level-0 risk-parity order compiler, tax-aware wash-sale engine, FastAPI service, and ClickHouse sidecar |
 | [`teamup`](https://github.com/DDay-FG/teamup) | Python (stdlib) | Zero-dependency cross-lab agent CLI with `fcntl` checkout locks, read-only mutation guard, and shared board |
 | [`fae`](https://github.com/DDay-FG/fae) | TypeScript | Multi-view 3D holographic embodiment for Looking Glass Go with IPA phoneme lip-sync and offline fixture simulator |
