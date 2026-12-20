@@ -1,41 +1,54 @@
-# Darrell Day
+<p>
+  <a href="https://darrell.day/">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="./art/wasatchStill.svg">
+      <img src="./art/wasatch.svg" width="100%" alt="Darrell Day · 戴睿. Sunrise over Mount Olympus in Utah’s Wasatch Range.">
+    </picture>
+  </a>
+</p>
 
-Founder at [TenFour Labs](https://tenfourlabs.ai/). Reinforcement-learning environments, local-first AI agent systems, and native software in Rust, Python, TypeScript, and Swift.
+I’m the founder of [TenFour Labs](https://tenfourlabs.ai/), where I build reinforcement learning environments for commercial credit.<br>I also work on [tools for coding agents](https://github.com/tenfour-labs/insights), language models on Apple silicon, and holographic displays.
 
-[darrell.day](https://darrell.day/) | [tenfourlabs.ai](https://tenfourlabs.ai/) | [LinkedIn](https://linkedin.com/in/darrellday/)
+<p align="center">
+  <a href="https://github.com/DDay-FG/spreading-bench"><img src="./art/spreadingBench.svg" width="33%" alt="Spreading Bench. Evaluating how models read financial statements."></a><a href="https://github.com/DDay-FG/memory-fit"><img src="./art/memoryFit.svg" width="34%" alt="Memory Fit. Experiments with large language models on Apple silicon."></a><a href="https://github.com/DDay-FG/hologram-stage"><img src="./art/hologramStage.svg" width="33%" alt="Hologram Stage. A Blender extension for Looking Glass displays."></a>
+</p>
 
-## RL Environments, ML Systems, and Quantitative Finance
+<details>
+<summary><strong>Explore all 18 projects</strong></summary>
 
-| Repository | Stack | Focus |
-| --- | --- | --- |
-| [`spreading-bench`](https://github.com/DDay-FG/spreading-bench) | Python | Open verifier, reward-soundness harness, and benchmark control plane for financial-statement spreading |
-| [`memory-fit`](https://github.com/DDay-FG/memory-fit) | Python, MLX, C11 | Empirical Apple Silicon ML systems benchmarks for oversized open-weights LLMs, BF16 bit-splitting (`97.15%` draft agreement, bit-exact GPU join), SSD ceilings, and negative results |
-| [`apie-portfolio-engine`](https://github.com/DDay-FG/apie-portfolio-engine) | Rust, Python, TypeScript | Level-0 risk-parity order compiler, tax-aware wash-sale engine, FastAPI service, and ClickHouse sidecar |
-| [`d3-finance-reasoning-mlx`](https://github.com/DDay-FG/d3-finance-reasoning-mlx) | Python, MLX | Apple Silicon MLX QLoRA training harness, dataset quality audits, and evaluation suite for financial reasoning and D3/Observable |
-| [`autoresearch-mlx`](https://github.com/DDay-FG/autoresearch-mlx) | Python, MLX, Rust | Fixed-time Apple Silicon transformer experiment loop with parity-tested Python and Rust analysis CLIs |
+### Finance and machine learning
 
-## Local-First AI Agent Systems
+- [Spreading Bench](https://github.com/DDay-FG/spreading-bench) checks how well a model maps line items from a 10-K to standard accounts. Six tests try to earn full credit with shortcuts.
+- [APIE Portfolio Engine](https://github.com/DDay-FG/apie-portfolio-engine) turns portfolio weights into trade orders and checks for wash sales.
+- [D3 Finance Reasoning](https://github.com/DDay-FG/d3-finance-reasoning-mlx) fine-tunes and evaluates models on financial reasoning and data visualization.
+- [Customer Purchase Prediction](https://github.com/DDay-FG/Customer-Purchase-Prediction) compares logistic regression with XGBoost on purchase data.
 
-| Repository | Stack | Focus |
-| --- | --- | --- |
-| [`tenfour-labs/insights`](https://github.com/tenfour-labs/insights) | Python, TypeScript, DuckDB | Local-first monitor, control panel, and Parquet/DuckDB archive for Skydive and multi-agent AI workflows on macOS |
-| [`trace-companion`](https://github.com/DDay-FG/trace-companion) | Swift 6, TypeScript, Bun | Localhost frosted-glass macOS companion and unified chronological timeline for live AI reasoning traces across five harnesses |
-| [`teamup`](https://github.com/DDay-FG/teamup) | Python (stdlib) | Zero-dependency cross-lab agent CLI with `fcntl` checkout locks, diff-only review handoffs, SQLite WAL board, and local checkpoint routing |
-| [`wut`](https://github.com/DDay-FG/wut) | Rust, AppKit | Native macOS Question Island, CLI, and MCP server routing interactive prompts across coding agents |
-| [`memory-os`](https://github.com/DDay-FG/memory-os) | Python, Docker | Local privacy-preserving memory gateway, AES-256-GCM hash-chained journal, PreCompact hooks, and MCP recall sidecars |
-| [`voice-stack`](https://github.com/DDay-FG/voice-stack) | Python, MLX | Local Apple Silicon speech-to-text and streaming Kokoro-82M text-to-speech services with prose filtering and offline speaker alignment |
+### Models on Apple silicon
 
-## Native macOS, Hardware, and 3D Systems
+- [Memory Fit](https://github.com/DDay-FG/memory-fit) tests how much of a language model needs to fit in memory. With eight bits per weight, the draft matched the full Qwen3-4B model on 1,943 of 2,000 tokens.
+- [Autoresearch MLX](https://github.com/DDay-FG/autoresearch-mlx) runs five-minute transformer training experiments.
+- [Voice Stack](https://github.com/DDay-FG/voice-stack) transcribes speech and reads text aloud locally.
 
-| Repository | Stack | Focus |
-| --- | --- | --- |
-| [`hologram-stage`](https://github.com/DDay-FG/hologram-stage) | Rust, Python, Blender | Blender 5+ extension with a Rust optics core (`lkgcore`), async HEVC quilt video encoder, closed-grammar command bar, and viewport HUD for Looking Glass displays |
-| [`audio-router`](https://github.com/DDay-FG/audio-router) | Swift 6, C11, Core Audio | Native macOS per-app audio router built on Apple's Core Audio Process Tap API with a lock-free C11 IOProc callback |
-| [`fae`](https://github.com/DDay-FG/fae) | TypeScript, Three.js | Multi-view 3D holographic embodiment for Looking Glass Go with IPA phoneme lip-sync and offline fixture simulator |
-| [`sofle-lab`](https://github.com/DDay-FG/sofle-lab) | Rust, Tauri, React | ZMK keyboard studio with a lossless `tree-sitter-devicetree` CST editor, Docker firmware builder, and UF2 flasher |
+### Coding agents
 
-## Also Public
+- [TenFour Insights](https://github.com/tenfour-labs/insights) lets you watch agent sessions on macOS and search their history.
+- [teamup](https://github.com/DDay-FG/teamup) lets agents assign work to one another, review changes, and share a task board.
+- [Wut?](https://github.com/DDay-FG/wut) brings questions from terminal sessions to the top of the Mac screen.
+- [Trace Companion](https://github.com/DDay-FG/trace-companion) puts live model traces from five tools on one timeline.
+- [Memory OS](https://github.com/DDay-FG/memory-os) stores and retrieves shared memories for coding agents.
 
-- [`agent-estate`](https://github.com/DDay-FG/agent-estate): Personal agent infrastructure usage study, extracted tools, and system design specifications.
-- [`agent-context-templates`](https://github.com/DDay-FG/agent-context-templates): Global `CLAUDE.md` and `AGENTS.md` templates paired with deterministic Python pre-execution and commit-msg enforcement hooks.
-- [`Customer-Purchase-Prediction`](https://github.com/DDay-FG/Customer-Purchase-Prediction): Logistic regression and XGBoost classification pipeline with WOE/IV screening, SHAP explanations, and Streamlit scorer.
+### Displays, audio, and keyboards
+
+- [Hologram Stage](https://github.com/DDay-FG/hologram-stage) renders Blender scenes for Looking Glass displays. The demo packs 66 views of one scene into a single image.
+- [Fae](https://github.com/DDay-FG/fae) animates a 3D avatar on a Looking Glass Go display.
+- [Audio Router](https://github.com/DDay-FG/audio-router) sends sound from each Mac app to the output you choose.
+- [Sofle Lab](https://github.com/DDay-FG/sofle-lab) edits keymaps, builds firmware, and flashes Sofle keyboards.
+
+### My setup
+
+- [Agent Estate](https://github.com/DDay-FG/agent-estate) documents how I use agents across macOS and Linux.
+- [Agent Context Templates](https://github.com/DDay-FG/agent-context-templates) pairs shared instructions with Python hooks for coding agents.
+
+</details>
+
+[darrell.day](https://darrell.day/) &nbsp;·&nbsp; [LinkedIn](https://linkedin.com/in/darrellday/)
